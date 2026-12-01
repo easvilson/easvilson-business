@@ -2,22 +2,24 @@ import { useState, type ReactNode } from "react";
 import {
   BarChart3,
   Cable,
+  Cctv,
   Cloud,
   Code2,
+  DoorOpen,
   FileText,
   Fingerprint,
   Globe,
   GraduationCap,
-  Headphones,
-  Monitor,
-  RefreshCw,
-  Shield,
+  Handshake,
+  Network,
+  Server,
   ShieldCheck,
   Smartphone,
   TrendingUp,
   UserCheck,
   Users,
   Wrench,
+  Zap,
 } from "lucide-react";
 import {
   assiduFeatures,
@@ -29,15 +31,16 @@ import {
   reasons,
   sectors,
   services,
+  audiences,
 } from "@/content/site";
 import { useSite } from "@/lib/site-context";
 import { Banner } from "@/components/banner";
 import { AngolaMap } from "@/components/angola-map";
 import { DashboardPreview, PhonePreview, ReportPreview } from "@/components/dashboard";
 
-const serviceIcons = [Cloud, Monitor, Fingerprint, GraduationCap, Globe, Code2, Smartphone];
+const serviceIcons = [Globe, Smartphone, Code2, Fingerprint, Cctv, Zap, DoorOpen, Network, Server, Wrench, GraduationCap];
 const benefitIcons = [TrendingUp, UserCheck, ShieldCheck, FileText, Cable, Cloud];
-const reasonIcons = [Users, Headphones, GraduationCap, Wrench, RefreshCw, Shield, Cable];
+const reasonIcons = [Handshake, Users, ShieldCheck, Code2];
 
 function Section({
   id,
@@ -238,9 +241,16 @@ export function HomePage() {
             </figure>
           ))}
         </div>
+        <ul className="mx-auto mt-4 flex max-w-6xl flex-wrap gap-2 px-5">
+          {audiences.map((name) => (
+            <li key={name} className="rounded-full border border-line bg-paper px-3 py-1 text-xs font-semibold">
+              {name}
+            </li>
+          ))}
+        </ul>
       </section>
 
-      <Section id="servicos" eyebrow="Serviços" title="Da cloud ao equipamento instalado." tone="mist">
+      <Section id="servicos" eyebrow="Serviços" title="Tecnologia, segurança e software." tone="mist">
         <div className="grid gap-4 md:grid-cols-2">
           {services.map((service, index) => {
             const Icon = serviceIcons[index] ?? Cloud;
@@ -328,7 +338,7 @@ export function HomePage() {
       <Section eyebrow="Benefícios" title="O que muda na operação." tone="mist">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {benefits.map((benefit, index) => {
-            const Icon = benefitIcons[index] ?? Shield;
+            const Icon = benefitIcons[index] ?? ShieldCheck;
             return (
               <article key={benefit.title} className="rounded-3xl bg-paper p-5 shadow-soft">
                 <Icon className="size-5 text-brand-deep" aria-hidden="true" />

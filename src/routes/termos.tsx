@@ -11,8 +11,8 @@ export const Route = createFileRoute("/termos")({
           <h1 className="mt-3 font-display text-4xl font-semibold">Termos de Utilização</h1>
           <div className="mt-8 space-y-4 text-pretty text-muted">
             <p>
-              O conteúdo deste site é institucional. Serve para apresentar a Easvilson Business, os produtos AssiduPro e
-              AssiduLocal, e os serviços de equipamento, instalação e formação.
+              O conteúdo deste site é institucional. Serve para apresentar a Easvilson – Tecnologias & Serviços, o
+              AssiduPro e os serviços de software, segurança eletrónica, redes e instalação.
             </p>
             <p>
               As características dos leitores seguem a informação pública dos fabricantes e podem variar conforme o

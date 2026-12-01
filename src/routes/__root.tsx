@@ -10,11 +10,11 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Easvilson Business — Gestão de presença e controlo de acesso" },
+      { title: "Easvilson Business — Tecnologias e serviços" },
       {
         name: "description",
         content:
-          "Tecnologia para controlo de presença, gestão de colaboradores e integração com leitores RFID e biométricos. AssiduPro, AssiduLocal e instalação em Angola.",
+          "Easvilson – Tecnologias & Serviços: software, sites, aplicações, controlo de assiduidade, CCTV, cercas, portões e redes em Angola.",
       },
       { name: "theme-color", content: "#7AC943" },
     ],

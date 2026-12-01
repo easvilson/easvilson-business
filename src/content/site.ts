@@ -1,10 +1,11 @@
 export const company = {
   name: "Easvilson Business",
-  slogan: "Tecnologia que simplifica a gestão e impulsiona resultados reais.",
-  phoneDisplay: "+244 929 064 398",
-  phoneTel: "+244929064398",
-  whatsapp: "244929064398",
-  email: "easvilsonbusiness@gmail.com",
+  legal: "Easvilson – Tecnologias & Serviços",
+  slogan: "Tecnologia que simplifica. Resultados que impulsionam.",
+  phoneDisplay: "+244 972 325 962",
+  phoneTel: "+244972325962",
+  whatsapp: "244972325962",
+  email: "easvilsonb@gmail.com",
   website: "www.easvilsonbusiness.com",
   websiteUrl: "https://www.easvilsonbusiness.com",
 } as const;
@@ -36,19 +37,19 @@ export type SiteContent = {
 };
 
 export const defaultSite: SiteContent = {
-  heroTitle: "Tecnologia inteligente para a gestão da sua empresa.",
+  heroTitle: "Tecnologia, segurança eletrónica e software.",
   heroSubtitle:
-    "Soluções completas para controlo de presença, gestão de colaboradores, instalação de equipamentos e integração com leitores RFID e biométricos.",
+    "Sites, aplicações, software de gestão, assiduidade, videovigilância, cercas, portões e redes. Instalação e suporte em Angola.",
   about: {
-    lead: "Empresa angolana de tecnologia para presença, acesso e integração de equipamentos.",
-    body: "A Easvilson Business desenvolve software e acompanha a instalação de leitores biométricos e RFID. O trabalho é tornar o controlo de assiduidade simples de operar e claro para a gestão — na cloud ou na rede local da organização. Também fazemos sites, software e aplicações Android à medida.",
+    lead: "Empresa angolana de tecnologias, segurança eletrónica e transformação digital.",
+    body: "A Easvilson – Tecnologias & Serviços desenvolve software e instala segurança eletrónica para empresas, instituições públicas, escolas e organizações. O mesmo fornecedor trata do equipamento, da configuração, da formação e do suporte.",
     storyTitle: "A nossa história",
     story:
-      "A Easvilson Business nasce de uma necessidade concreta: muitas organizações ainda controlam a presença com folhas de ponto, chamadas e registos dispersos.\n\nA resposta junta software e equipamento. O AssiduPro organiza colaboradores, registos e relatórios. O AssiduLocal serve quem prefere operar dentro da própria rede. Os leitores biométricos e RFID fecham o circuito, da entrada até ao painel.\n\nO serviço não termina na entrega. Montamos, configuramos, formamos quem vai usar o sistema e ficamos disponíveis para suporte.",
+      "A Easvilson nasce de uma necessidade concreta: muitas organizações ainda controlam a presença com folhas de ponto, chamadas e registos dispersos.\n\nA resposta começou no software e no equipamento de assiduidade. O AssiduPro organiza colaboradores, registos e relatórios. Os leitores biométricos e RFID fecham o circuito, da entrada até ao painel.\n\nHoje o trabalho é mais largo. Além da gestão de presença, a Easvilson instala videovigilância, cercas elétricas, motores de portão e redes, e desenvolve sites, aplicações e software à medida. O serviço não termina na entrega: montamos, configuramos, formamos quem vai usar e ficamos disponíveis para suporte.",
     mission:
-      "Simplificar a gestão de pessoas com tecnologia prática, segura e adaptada à realidade das organizações angolanas.",
+      "Levar tecnologia prática às organizações angolanas: software, segurança eletrónica e redes, com instalação e suporte no mesmo serviço.",
     vision:
-      "Ser uma referência nacional em assiduidade e controlo de acesso, reconhecida pela clareza das soluções e pela proximidade do suporte.",
+      "Ser uma referência em soluções tecnológicas e segurança eletrónica, reconhecida pela clareza do trabalho e pela proximidade do suporte.",
     values: [
       {
         title: "Confiança",
@@ -80,39 +81,59 @@ export const defaultSite: SiteContent = {
 
 export const services = [
   {
-    title: "AssiduPro Cloud",
-    text: "Sistema online para gestão de presença, colaboradores e relatórios, acessível a partir do escritório.",
-    points: ["Multiempresa", "Tempo real", "PDF e Excel"],
-  },
-  {
-    title: "AssiduLocal",
-    text: "Sistema desktop para empresas que preferem manter a operação na própria rede.",
-    points: ["Rede local", "Leitor USB", "Operação contínua"],
-  },
-  {
-    title: "Venda de equipamentos",
-    text: "Leitores biométricos, leitores RFID e controladores de acesso escolhidos para o fluxo da organização.",
-    points: ["Biometria", "Cartão RFID", "TCP/IP"],
-  },
-  {
-    title: "Instalação e formação",
-    text: "Montagem, configuração, treinamento da equipa e suporte técnico depois da entrada em funcionamento.",
-    points: ["Montagem", "Configuração", "Suporte"],
-  },
-  {
-    title: "Criação de sites",
-    text: "Sites institucionais feitos à medida, para apresentar a empresa e receber pedidos de contacto.",
+    title: "Websites profissionais",
+    text: "Sites institucionais para apresentar a empresa e receber pedidos de contacto.",
     points: ["Institucional", "Telemóvel", "Contacto direto"],
   },
   {
-    title: "Software personalizado",
-    text: "Programas desenhados para o processo da organização, com integração ao que já está em uso.",
+    title: "Aplicações",
+    text: "Aplicações para Android, iOS e web, feitas para o uso da organização.",
+    points: ["Android", "iOS", "Web"],
+  },
+  {
+    title: "Software de gestão",
+    text: "Programas de gestão desenhados para o processo da organização.",
     points: ["À medida", "Gestão", "Integração"],
   },
   {
-    title: "Aplicações APK",
-    text: "Aplicações Android personalizadas, entregues em APK para a equipa instalar no telemóvel.",
-    points: ["Android", "APK", "Uso interno"],
+    title: "Assiduidade e acesso",
+    text: "Sistemas de controlo de presença e de acesso, com biometria, RFID e o AssiduPro.",
+    points: ["Biometria", "RFID", "AssiduPro"],
+  },
+  {
+    title: "Videovigilância",
+    text: "Instalação de sistemas de CCTV para acompanhar as instalações.",
+    points: ["CCTV", "Instalação", "Marcas reconhecidas"],
+  },
+  {
+    title: "Cercas elétricas",
+    text: "Instalação de cercas elétricas como parte da segurança do perímetro.",
+    points: ["Perímetro", "Instalação", "Suporte"],
+  },
+  {
+    title: "Motores de portão",
+    text: "Automatização de portões com motores automáticos.",
+    points: ["Portões", "Motores", "Configuração"],
+  },
+  {
+    title: "Redes informáticas",
+    text: "Instalação, configuração, administração e manutenção de redes empresariais.",
+    points: ["Cablagem", "Configuração", "Manutenção"],
+  },
+  {
+    title: "Cloud e servidores",
+    text: "Soluções em cloud e servidores para o software e os dados da organização.",
+    points: ["Cloud", "Servidores", "Acesso reservado"],
+  },
+  {
+    title: "Manutenção informática",
+    text: "Manutenção preventiva e corretiva, com assistência técnica especializada.",
+    points: ["Preventiva", "Corretiva", "Assistência"],
+  },
+  {
+    title: "Formação",
+    text: "Capacitação de quem vai operar os sistemas no dia a dia.",
+    points: ["Utilizadores", "No terreno", "Português"],
   },
 ] as const;
 
@@ -125,11 +146,11 @@ export const products = [
     specs: ["Leitor biométrico", "Cartão RFID", "TCP/IP", "USB Host"],
   },
   {
-    name: "Hikvision DS-K1A8503MF",
+    name: "Hikvision DS-K1A8503MF-B",
     image: "/media/hikvision.jpg",
-    alt: "Terminal Hikvision DS-K1A8503MF",
-    summary: "Terminal de impressão digital e cartão RFID para controlo de acesso e de presença.",
-    specs: ["Cartão RFID", "Impressão digital", "TCP/IP", "USB"],
+    alt: "Terminal Hikvision DS-K1A8503MF-B",
+    summary: "Terminal inteligente de controlo de assiduidade, com impressão digital e cartão MIFARE.",
+    specs: ["Biometria", "MIFARE", "1.000 utilizadores", "TCP/IP e USB"],
   },
   {
     name: "Leitor RFID USB",
@@ -172,13 +193,19 @@ export const benefits = [
 ] as const;
 
 export const reasons = [
-  { title: "Equipa especializada", text: "Software, equipamentos e instalação na mesma equipa." },
-  { title: "Suporte técnico", text: "Acompanhamento depois da montagem, não só na entrega." },
-  { title: "Treinamento", text: "Quem opera o sistema aprende no próprio fluxo de trabalho." },
-  { title: "Instalação profissional", text: "Montagem e configuração na rede do cliente." },
-  { title: "Atualizações constantes", text: "O software evolui sem trocar a forma de trabalhar." },
-  { title: "Segurança dos dados", text: "Informação de presença tratada com acesso reservado." },
-  { title: "Vários fabricantes", text: "Integração com equipamentos de marcas diferentes." },
+  { title: "Um só fornecedor", text: "Software, segurança eletrónica, redes e suporte na mesma equipa." },
+  { title: "Equipa técnica", text: "Instalação, configuração e assistência feitas por quem conhece o sistema." },
+  { title: "Marcas reconhecidas", text: "Equipamentos Hikvision, ZKTeco e outras marcas usadas no terreno." },
+  { title: "Software próprio", text: "O AssiduPro e os programas à medida são desenvolvidos pela Easvilson." },
+] as const;
+
+export const audiences = [
+  "Empresas",
+  "Escolas",
+  "Universidades",
+  "Hospitais",
+  "Indústrias",
+  "Instituições públicas",
 ] as const;
 
 export const sectors = [

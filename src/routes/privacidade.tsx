@@ -11,7 +11,7 @@ export const Route = createFileRoute("/privacidade")({
           <h1 className="mt-3 font-display text-4xl font-semibold">Política de Privacidade</h1>
           <div className="mt-8 space-y-4 text-pretty text-muted">
             <p>
-              Este site apresenta a Easvilson Business, o AssiduPro, o AssiduLocal e os serviços de instalação. Não cria
+              Este site apresenta a Easvilson – Tecnologias & Serviços, o AssiduPro e os serviços de instalação. Não cria
               contas e não guarda pedidos de contacto num servidor.
             </p>
             <p>

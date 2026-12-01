@@ -116,7 +116,8 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-4">
         <div className="md:col-span-2">
           <img src="/media/logo-light.png" alt="Easvilson Business" className="h-10 w-auto" />
-          <p className="mt-4 max-w-sm text-sm text-line">
+          {onSkin ? null : <p className="mt-4 text-sm font-semibold">{company.legal}</p>}
+          <p className={`${onSkin ? "mt-4" : "mt-2"} max-w-sm text-sm text-line`}>
             {onSkin ? "Catálogos de cuidado da pele. O preço e a disponibilidade confirmam-se no pedido." : company.slogan}
           </p>
         </div>

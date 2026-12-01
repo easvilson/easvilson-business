@@ -79,25 +79,56 @@ export function normalizeSite(input: unknown): SiteContent {
     };
   });
   return {
-    heroTitle: line(data.heroTitle, 140, defaultSite.heroTitle),
-    heroSubtitle: line(data.heroSubtitle, 360, defaultSite.heroSubtitle),
+    heroTitle: (() => {
+      const previous = ["Tecnologia inteligente para a gestão da sua empresa."];
+      const title = line(data.heroTitle, 140, defaultSite.heroTitle);
+      return previous.includes(title) ? defaultSite.heroTitle : title;
+    })(),
+    heroSubtitle: (() => {
+      const previous = [
+        "Soluções completas para controlo de presença, gestão de colaboradores, instalação de equipamentos e integração com leitores RFID e biométricos.",
+      ];
+      const subtitle = line(data.heroSubtitle, 360, defaultSite.heroSubtitle);
+      return previous.includes(subtitle) ? defaultSite.heroSubtitle : subtitle;
+    })(),
     about: {
-      lead: line(data.about.lead, 280, base.lead),
+      lead: (() => {
+        const previous = ["Empresa angolana de tecnologia para presença, acesso e integração de equipamentos."];
+        const lead = line(data.about.lead, 280, base.lead);
+        return previous.includes(lead) ? base.lead : lead;
+      })(),
       body: (() => {
         const previous = [
           "A Easvilson Business desenvolve software e acompanha a instalação de leitores biométricos e RFID. O trabalho é tornar o controlo de assiduidade simples de operar e claro para a gestão — na cloud ou na rede local da organização.",
           "A Easvilson Business desenvolve software e acompanha a instalação de leitores biométricos e RFID. O trabalho é tornar o controlo de assiduidade simples de operar e claro para a gestão — na cloud ou na rede local da organização. Também fazemos sites, software e aplicações Android à medida, e disponibilizamos produtos de skincare.",
+          "A Easvilson Business desenvolve software e acompanha a instalação de leitores biométricos e RFID. O trabalho é tornar o controlo de assiduidade simples de operar e claro para a gestão — na cloud ou na rede local da organização. Também fazemos sites, software e aplicações Android à medida.",
         ];
         const body = line(data.about.body, 900, base.body);
         return previous.includes(body) ? base.body : body;
       })(),
       storyTitle: line(data.about.storyTitle, 80, base.storyTitle),
       story: (() => {
+        const previous = [
+          "A Easvilson Business nasce de uma necessidade concreta: muitas organizações ainda controlam a presença com folhas de ponto, chamadas e registos dispersos.\n\nA resposta junta software e equipamento. O AssiduPro organiza colaboradores, registos e relatórios. O AssiduLocal serve quem prefere operar dentro da própria rede. Os leitores biométricos e RFID fecham o circuito, da entrada até ao painel.\n\nO serviço não termina na entrega. Montamos, configuramos, formamos quem vai usar o sistema e ficamos disponíveis para suporte.",
+        ];
         const story = cleanText(data.about.story, 4000);
-        return story.length > 0 ? story : base.story;
+        if (story.length === 0 || previous.includes(story)) return base.story;
+        return story;
       })(),
-      mission: line(data.about.mission, 400, base.mission),
-      vision: line(data.about.vision, 400, base.vision),
+      mission: (() => {
+        const previous = [
+          "Simplificar a gestão de pessoas com tecnologia prática, segura e adaptada à realidade das organizações angolanas.",
+        ];
+        const mission = line(data.about.mission, 400, base.mission);
+        return previous.includes(mission) ? base.mission : mission;
+      })(),
+      vision: (() => {
+        const previous = [
+          "Ser uma referência nacional em assiduidade e controlo de acesso, reconhecida pela clareza das soluções e pela proximidade do suporte.",
+        ];
+        const vision = line(data.about.vision, 400, base.vision);
+        return previous.includes(vision) ? base.vision : vision;
+      })(),
       values,
       photos,
     },

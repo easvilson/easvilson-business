@@ -8,7 +8,7 @@ export const Route = createFileRoute("/historia")({
       { title: "A nossa história — Easvilson Business" },
       {
         name: "description",
-        content: "Como a Easvilson Business passou do registo em papel para software e equipamentos de presença.",
+        content: "Como a Easvilson passou do controlo de presença para tecnologias, segurança eletrónica e software.",
       },
     ],
   }),

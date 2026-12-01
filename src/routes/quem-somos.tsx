@@ -9,7 +9,7 @@ export const Route = createFileRoute("/quem-somos")({
       {
         name: "description",
         content:
-          "A Easvilson Business desenvolve software e acompanha a instalação de leitores biométricos e RFID em Angola.",
+          "A Easvilson – Tecnologias & Serviços desenvolve software e instala segurança eletrónica em Angola.",
       },
     ],
   }),
