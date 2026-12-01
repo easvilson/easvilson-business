@@ -255,19 +255,24 @@ export function HomePage() {
           {services.map((service, index) => {
             const Icon = serviceIcons[index] ?? Cloud;
             return (
-              <article key={service.title} className="rounded-3xl border border-line bg-paper p-6 shadow-soft">
-                <span className="grid size-11 place-items-center rounded-2xl bg-brand text-ink">
-                  <Icon className="size-5" aria-hidden="true" />
-                </span>
-                <h3 className="mt-5 font-display text-xl font-semibold">{service.title}</h3>
-                <p className="mt-2 text-sm text-pretty text-muted">{service.text}</p>
-                <ul className="mt-4 flex flex-wrap gap-2">
-                  {service.points.map((point) => (
-                    <li key={point} className="rounded-full bg-mist px-3 py-1 text-xs font-medium">
-                      {point}
-                    </li>
-                  ))}
-                </ul>
+              <article key={service.title} className="overflow-hidden rounded-3xl border border-line bg-paper shadow-soft">
+                <div className="relative aspect-[16/10] bg-mist">
+                  <img src={service.image} alt={service.alt} className="h-full w-full object-cover" />
+                  <span className="absolute left-4 top-4 grid size-11 place-items-center rounded-2xl bg-brand text-ink shadow-soft">
+                    <Icon className="size-5" aria-hidden="true" />
+                  </span>
+                </div>
+                <div className="p-6">
+                  <h3 className="font-display text-xl font-semibold">{service.title}</h3>
+                  <p className="mt-2 text-sm text-pretty text-muted">{service.text}</p>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {service.points.map((point) => (
+                      <li key={point} className="rounded-full bg-mist px-3 py-1 text-xs font-medium">
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </article>
             );
           })}
